@@ -9,7 +9,7 @@ using AirlyNet.Models; // required for using data models
 ```
 Also you need to define apiKey variable (recommended to have it in env/or to have special config file where are they stored)
 
-*required on top of file/method or as the class static variable*
+*required on top of file/method or as the class static variable* 
 ```csharp
 readonly string apiKey = "your api key"; 
 
